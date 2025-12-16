@@ -5,7 +5,7 @@ Prerequisites
 - Git
 - Gradle 
 
-Clone the repository
+Clone the repository and use an IDE (Android Studio Otter 2)
 ```
 git clone https://github.com/arco2121/Swissy.git
 cd Swissy
