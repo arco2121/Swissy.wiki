@@ -11,17 +11,4 @@ git clone https://github.com/arco2121/Swissy.git
 cd Swissy
 ```
 
-Build with Maven
-```
-# If the project uses Maven
-mvn clean package
-# Artifact will be in target/ (e.g. target/swissy-<version>.jar)
-```
-
-Run the packaged application
-```
-# Example (adjust the jar name)
-java -jar target/swissy-<version>.jar
-```
-
 Or just download the android installation package
