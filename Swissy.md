@@ -1,5 +1,3 @@
-# Swissy
-
 Swissy — The tool for survivance.
 
 Welcome to the Swissy project. This wiki contains documentation that will help you build, run, configure, and contribute to Swissy.
