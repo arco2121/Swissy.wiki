@@ -7,13 +7,8 @@ Welcome to the Swissy project. This wiki contains documentation that will help y
 
 Main pages
 - Installation — how to build and install Swissy
-- Quick Start — minimal steps to run Swissy
-- Configuration — configuration options and examples
-- Usage — common workflows and CLI/API examples
-- Architecture — high-level design and module descriptions
-- Contributing — how to help and contribute
 - FAQ — frequently asked questions
-- Changelog — release history and notes
+- Changelog — Check commits
 
 Status
 - Build status: In progress
