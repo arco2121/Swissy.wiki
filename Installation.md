@@ -1,5 +1,3 @@
-# Installation
-
 This page explains how to get Swissy running locally. Replace any TODOs below with the project-specific build tool and commands used in this repository.
 
 Prerequisites
